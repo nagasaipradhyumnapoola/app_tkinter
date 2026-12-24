@@ -1,8 +1,8 @@
 # StudyPilot
 
-A small, complete desktop study planner built with **Python, Tkinter/ttk and SQLite**.
-Uses the default Tkinter appearance: standard tabs, label frames, buttons, inputs and system fonts.
-Works offline. No account, server, API key, pip package, or paid service is needed.
+StudyPilot is an offline desktop study planner for students. Add your subjects, exam dates and topics, and it turns your available study time into a prioritized plan. You can run focus sessions, review your progress and keep your study history locally.
+
+Built with **Python, Tkinter/ttk and SQLite**. No account, server, API key, external Python package, or paid service is required.
 
 ## Download the Windows executable
 
